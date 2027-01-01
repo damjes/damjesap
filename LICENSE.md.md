@@ -1,28 +1,28 @@
 _Aceasta este traducerea oficială în limba moldovenească. Versiunea obligatorie este cea originală, în limba esperanto (fișierul `LICENSE.md`)._
 
-# DamjesaP – Licența Damjesană v. 2.1
+# DamjesaP – Licența Damjesană v. 2.2
 
 1. Fiecare utilizator are patru libertăți fundamentale de care poate beneficia pe termen nelimitat în întreaga lume:
 
     0. Libertatea de a folosi lucrarea pentru orice scop.
 
-    1. Libertatea de a studia cum funcționează lucrarea și de a o modifica după propriile nevoi.
+    1. Libertatea de a studia cum funcționează lucrarea și de a o modifica în dependență de necesitățile sale.
        Accesul la forma sursă a lucrării este o condiție prealabilă pentru această libertate.
 
-    2. Libertatea de a distribui copii, ca utilizatorul să poată, de exemplu, să-și ajute vecinul.
+    2. Libertatea de a distribui copii, ca utilizatorul să poată, de exemplu, să-și ajute vecinii.
 
-    3. Libertatea de a îmbunătățî lucrarea și de a împărți propriile îmbunătățîri cu toți.
+    3. Libertatea de a îmbunătăți lucrarea și de a împărți propriile îmbunătățiri cu toți.
        Accesul la forma sursă a lucrării este o condiție prealabilă pentru această libertate.
 
-2. Nimeni nu are dreptul să anuleze sau să restrîngă vreuna dintre libertățile de mai sus pentru nimeni, inclusiv prin restrîngerea acestor drepturi teritorial sau geografic.
+2. Nimeni nu are dreptul să anuleze sau să restrîngă vreuna dintre libertățile de mai sus în privința vreunei persoane, inclusiv prin mijloace juridice, tehnice, teritoriale sau geografice, și nici să ascundă existența acestor libertăți.
 
-3. Nimeni nu are dreptul să permită ca aceste libertăți să fie anulate sau restrînse
-   pentru oricine, în lucrări derivate.
+3. Nimeni nu are dreptul să permită ca, în lucrările derivate, aceste libertăți să fie anulate sau restrînse în privința vreunei persoane
+   ori ca existența lor să fie ascunsă.
 
 4. Lucrările derivate trebuie să indice clar dacă sînt (sau nu) legate de autorul original,
    inclusiv, printre altele, prin menționarea numelui autorului original și prin eventuala schimbare a numelui sau a mărcii.
 
-5. Lucrarea este oferită _așa cum este_, fără nicio garanție expresă sau implicită.
+5. Lucrarea dată este oferită _așa cum este_, fără nicio garanție expresă sau implicită.
    Utilizatorul folosește lucrarea pe propriul risc.
 
 ---

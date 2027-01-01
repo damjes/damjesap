@@ -1,6 +1,6 @@
 _Ten tekst to oficjalne tłumaczenie na język polski. Obowiązujący jest oryginał w Esperanto (plik `LICENSE.md`)._
 
-# DamjesaP – Licencja Damjesa v. 2.1
+# DamjesaP – Licencja Damjesa v. 2.2
 
 1. Każdy użytkownik ma cztery podstawowe wolności, którymi może się cieszyć bezterminowo na całym świecie:
 
@@ -9,15 +9,15 @@ _Ten tekst to oficjalne tłumaczenie na język polski. Obowiązujący jest orygi
     1. Wolność badania, jak utwór działa, oraz zmieniania go zgodnie ze swoïmi potrzebami.
        Dostępność formy źródłowej utworu jest warunkiem koniecznym tej wolności.
 
-    2. Wolność rozpowszechniania kopii, aby użytkownik mógł, na przykład, pomóc swojemu sąsiadowi.
+    2. Wolność rozpowszechniania kopii, aby użytkownik mógł, na przykład, pomóc swoïm sąsiadom.
 
     3. Wolność ulepszania utworu i dzielenia się własnymi ulepszeniami ze wszystkimi.
        Dostępność formy źródłowej utworu jest warunkiem koniecznym tej wolności.
 
-2. Nikt nie ma prawa unieważnić ani ograniczyć żadnej z powyższych wolności wobec kogokolwiek, w tym ograniczyć tych praw terytorialnie lub geögraficznie.
+2. Nikt nie ma prawa unieważnić ani ograniczyć żadnej z powyższych wolności wobec kogokolwiek, w tym prawnie, technicznie, terytorialnie lub geögraficznie, ani zatajać ich istnienia.
 
 3. Nikt nie ma prawa zezwolić, by w dziełach pochodnych
-   te wolności zostały unieważnione lub ograniczone komukolwiek.
+   te wolności zostały unieważnione, ograniczone komukolwiek ani zatajone.
 
 4. Dzieła pochodne muszą jasno wskazywać, czy są powiązane, czy niepowiązane z autorem oryginału,
    między innymi poprzez wzmiankę o nazwisku autora oryginału oraz ewentuälną zmianę nazwy i marki.
